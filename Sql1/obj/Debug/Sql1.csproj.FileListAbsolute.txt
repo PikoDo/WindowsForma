@@ -1,0 +1,16 @@
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.csproj.AssemblyReference.cache
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.Loginform.resources
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.Properties.Resources.resources
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.csproj.GenerateResource.cache
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.csproj.CoreCompileInputs.cache
+D:\Новая папка\1zadanie\Sql1\bin\Debug\Sql1.exe.config
+D:\Новая папка\1zadanie\Sql1\bin\Debug\Sql1.exe
+D:\Новая папка\1zadanie\Sql1\bin\Debug\Sql1.pdb
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.exe
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.pdb
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.exe.config
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.RegisterForm.resources
+D:\Новая папка\1zadanie\Sql1\bin\Debug\MySql.Data.dll
+D:\Новая папка\1zadanie\Sql1\bin\Debug\MySql.Data.xml
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql1.csproj.Up2Date
+D:\Новая папка\1zadanie\Sql1\obj\Debug\Sql.MainForm.resources
